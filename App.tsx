@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import NavBar from './components/NavBar';
 import TextToSpeechTab from './components/TextToSpeechTab';
@@ -48,7 +49,7 @@ const App: React.FC = () => {
       </main>
 
       <footer className="border-t border-white/10 mt-12 py-8 text-center text-gray-600 text-sm">
-        <p>© 2024 VoxUniverse AI. Powered by Google Gemini 2.5 Flash Technology.</p>
+        <p>© 2024 VoxUniverse AI. Powered by Google Gemini 3 Pro Technology.</p>
         <p className="mt-2">Use responsibly. Generated voices are artificial.</p>
       </footer>
     </div>

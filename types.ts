@@ -36,7 +36,8 @@ export interface ChatMessage {
 
 export interface GeneratedAudio {
   id: string;
-  url: string; // Blob URL
+  url: string; // WAV Blob URL (for preview)
+  pcmBytes: Uint8Array; // Raw PCM for encoding to other formats
   textSnippet: string;
   voice: VoiceName;
   timestamp: number;
