@@ -1,0 +1,7 @@
+{
+  "name": "VoxUniverse AI",
+  "description": "The most realistic AI voice platform. Generate unlimited human-quality voiceovers, interact with agents, and transcribe audio using Google Gemini 2.5 technology.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
